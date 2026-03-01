@@ -1,7 +1,7 @@
 import { FEEDS, INTEL_SOURCES, SOURCE_REGION_MAP } from '@/config/feeds';
 import { PANEL_CATEGORY_MAP } from '@/config/panels';
 import { SITE_VARIANT } from '@/config/variant';
-import { LANGUAGES, changeLanguage, getCurrentLanguage, t } from '@/services/i18n';
+import { LANGUAGES, NDN_LANGUAGES, changeLanguage, getCurrentLanguage, t } from '@/services/i18n';
 import { getAiFlowSettings, setAiFlowSetting, getStreamQuality, setStreamQuality, STREAM_QUALITY_OPTIONS } from '@/services/ai-flow-settings';
 import type { StreamQuality } from '@/services/ai-flow-settings';
 import { escapeHtml } from '@/utils/sanitize';
@@ -322,10 +322,12 @@ export class UnifiedSettings {
     }
     html += `</select>`;
 
-    // Language section
+    // Language section — NDN variant shows only English + Hindi
+    const variant = SITE_VARIANT || 'full';
+    const availableLanguages = variant === 'ndn' ? NDN_LANGUAGES : LANGUAGES;
     html += `<div class="ai-flow-section-label">${t('header.languageLabel')}</div>`;
     html += `<select class="unified-settings-lang-select">`;
-    for (const lang of LANGUAGES) {
+    for (const lang of availableLanguages) {
       const selected = lang.code === currentLang ? ' selected' : '';
       html += `<option value="${lang.code}"${selected}>${lang.flag} ${lang.label}</option>`;
     }

@@ -1,0 +1,2097 @@
+{
+  "app": {
+    "title": "राष्ट्रीय रक्षा नेटवर्क",
+    "description": "AI अंतर्दृष्टि के साथ वैश्विक स्थिति"
+  },
+  "countryBrief": {
+    "identifying": "देश की पहचान हो रही है...",
+    "locating": "क्षेत्र का पता लगाया जा रहा है...",
+    "limitedCoverage": "सीमित कवरेज",
+    "instabilityIndex": "अस्थिरता सूचकांक",
+    "notTracked": "ट्रैक नहीं किया गया — {{country}} CII टियर-1 सूची में नहीं है",
+    "intelBrief": "खुफिया संक्षिप्त",
+    "generatingBrief": "खुफिया संक्षिप्त तैयार हो रहा है...",
+    "topNews": "प्रमुख समाचार",
+    "activeSignals": "सक्रिय संकेत",
+    "timeline": "7-दिन की समयरेखा",
+    "predictionMarkets": "पूर्वानुमान बाज़ार",
+    "loadingMarkets": "पूर्वानुमान बाज़ार लोड हो रहे हैं...",
+    "infrastructure": "अवसंरचना जोखिम",
+    "briefUnavailable": "AI संक्षिप्त अनुपलब्ध — सेटिंग्स में GROQ_API_KEY कॉन्फ़िगर करें।",
+    "cached": "कैश्ड",
+    "fresh": "ताज़ा",
+    "noMarkets": "कोई पूर्वानुमान बाज़ार नहीं मिला",
+    "loadingIndex": "सूचकांक लोड हो रहा है...",
+    "components": {
+      "unrest": "अशांति",
+      "conflict": "संघर्ष",
+      "security": "सुरक्षा",
+      "information": "सूचना"
+    },
+    "signals": {
+      "protests": "विरोध प्रदर्शन",
+      "militaryAir": "सैन्य विमान",
+      "militarySea": "सैन्य पोत",
+      "outages": "आउटेज",
+      "earthquakes": "भूकंप",
+      "displaced": "विस्थापित",
+      "climate": "जलवायु तनाव",
+      "conflictEvents": "संघर्ष घटनाएँ",
+      "activeStrikes": "सक्रिय हमले",
+      "aviationDisruptions": "हवाईअड्डा व्यवधान"
+    },
+    "timeAgo": {
+      "m": "{{count}} मिनट पहले",
+      "h": "{{count}} घंटे पहले",
+      "d": "{{count}} दिन पहले"
+    },
+    "infra": {
+      "pipeline": "पाइपलाइन",
+      "cable": "समुद्री केबल",
+      "datacenter": "डेटा केंद्र",
+      "base": "सैन्य अड्डे",
+      "nuclear": "परमाणु सुविधाएँ",
+      "port": "बंदरगाह"
+    },
+    "levels": {
+      "critical": "गंभीर",
+      "high": "उच्च",
+      "elevated": "बढ़ा हुआ",
+      "moderate": "मध्यम",
+      "normal": "सामान्य",
+      "low": "निम्न"
+    },
+    "trends": {
+      "rising": "बढ़ रहा है",
+      "falling": "गिर रहा है",
+      "stable": "स्थिर"
+    },
+    "fallback": {
+      "instabilityIndex": "**अस्थिरता सूचकांक: {{score}}/100** ({{level}}, {{trend}})",
+      "protestsDetected": "{{count}} सक्रिय विरोध प्रदर्शन का पता चला",
+      "aircraftTracked": "{{count}} सैन्य विमान ट्रैक किए गए",
+      "vesselsTracked": "{{count}} सैन्य पोत ट्रैक किए गए",
+      "internetOutages": "{{count}} इंटरनेट आउटेज",
+      "recentEarthquakes": "{{count}} हाल के भूकंप",
+      "stockIndex": "शेयर सूचकांक: {{value}}",
+      "recentHeadlines": "**हाल की सुर्खियाँ:**",
+      "activeStrikes": "{{count}} सक्रिय हमलों का पता चला"
+    }
+  },
+  "header": {
+    "world": "विश्व",
+    "tech": "तकनीक",
+    "live": "लाइव",
+    "search": "खोजें",
+    "settings": "सेटिंग्स",
+    "sources": "स्रोत",
+    "copyLink": "लिंक कॉपी करें",
+    "fullscreen": "पूर्ण स्क्रीन",
+    "pinMap": "मानचित्र को शीर्ष पर पिन करें",
+    "viewOnGitHub": "GitHub पर देखें",
+    "filterSources": "स्रोत फ़िल्टर करें...",
+    "sourcesEnabled": "{{enabled}}/{{total}} सक्षम",
+    "finance": "वित्त",
+    "toggleTheme": "डार्क/लाइट मोड टॉगल करें",
+    "panelDisplayCaption": "डैशबोर्ड पर कौन से पैनल दिखाने हैं चुनें",
+    "tabGeneral": "सामान्य",
+    "tabPanels": "पैनल",
+    "tabSources": "स्रोत",
+    "languageLabel": "भाषा",
+    "sourceRegionAll": "सभी",
+    "sourceRegionWorldwide": "विश्वव्यापी",
+    "sourceRegionUS": "संयुक्त राज्य अमेरिका",
+    "sourceRegionMiddleEast": "मध्य पूर्व",
+    "sourceRegionAfrica": "अफ़्रीका",
+    "sourceRegionLatAm": "लैटिन अमेरिका",
+    "sourceRegionAsiaPacific": "एशिया-प्रशांत",
+    "sourceRegionEurope": "यूरोप",
+    "sourceRegionTopical": "सामयिक",
+    "sourceRegionIntel": "खुफिया",
+    "sourceRegionTechNews": "तकनीक समाचार",
+    "sourceRegionAiMl": "AI और ML",
+    "sourceRegionStartupsVc": "स्टार्टअप्स और VC",
+    "sourceRegionRegionalTech": "क्षेत्रीय पारिस्थितिकी",
+    "sourceRegionDeveloper": "डेवलपर",
+    "sourceRegionCybersecurity": "साइबर सुरक्षा",
+    "sourceRegionTechPolicy": "नीति और अनुसंधान",
+    "sourceRegionTechMedia": "मीडिया और पॉडकास्ट",
+    "sourceRegionMarkets": "बाज़ार और विश्लेषण",
+    "sourceRegionFixedIncomeFx": "निश्चित आय और विदेशी मुद्रा",
+    "sourceRegionCommodities": "वस्तुएँ",
+    "sourceRegionCryptoDigital": "क्रिप्टो और डिजिटल",
+    "sourceRegionCentralBanks": "केंद्रीय बैंक और अर्थव्यवस्था",
+    "sourceRegionDeals": "सौदे और कॉर्पोरेट",
+    "sourceRegionFinRegulation": "वित्तीय विनियमन",
+    "sourceRegionGulfMena": "खाड़ी और MENA",
+    "filterPanels": "पैनल फ़िल्टर करें...",
+    "panelCatCore": "मुख्य",
+    "panelCatIntelligence": "खुफिया",
+    "panelCatRegionalNews": "क्षेत्रीय समाचार",
+    "panelCatMarketsFinance": "बाज़ार और वित्त",
+    "panelCatTopical": "सामयिक",
+    "panelCatDataTracking": "डेटा और ट्रैकिंग",
+    "panelCatTechAi": "तकनीक और AI",
+    "panelCatStartupsVc": "स्टार्टअप्स और VC",
+    "panelCatSecurityPolicy": "सुरक्षा और नीति",
+    "panelCatMarkets": "बाज़ार",
+    "panelCatFixedIncomeFx": "निश्चित आय और विदेशी मुद्रा",
+    "panelCatCommodities": "वस्तुएँ",
+    "panelCatCryptoDigital": "क्रिप्टो और डिजिटल",
+    "panelCatCentralBanks": "केंद्रीय बैंक और अर्थ.",
+    "panelCatDeals": "सौदे और संस्थागत",
+    "panelCatGulfMena": "खाड़ी और MENA",
+    "panelCatTradePolicy": "व्यापार नीति"
+  },
+  "panels": {
+    "liveNews": "लाइव समाचार",
+    "markets": "बाज़ार",
+    "map": "वैश्विक स्थिति",
+    "techMap": "वैश्विक तकनीक",
+    "techHubs": "प्रमुख तकनीक केंद्र",
+    "status": "सिस्टम स्थिति",
+    "insights": "AI अंतर्दृष्टि",
+    "strategicPosture": "AI सामरिक मुद्रा",
+    "cii": "देश अस्थिरता",
+    "strategicRisk": "सामरिक जोखिम अवलोकन",
+    "intel": "खुफिया फ़ीड",
+    "gdeltIntel": "लाइव खुफिया",
+    "cascade": "अवसंरचना कैस्केड",
+    "politics": "विश्व समाचार",
+    "us": "संयुक्त राज्य अमेरिका",
+    "europe": "यूरोप",
+    "middleeast": "मध्य पूर्व",
+    "africa": "अफ़्रीका",
+    "latam": "लैटिन अमेरिका",
+    "asia": "एशिया-प्रशांत",
+    "energy": "ऊर्जा एवं संसाधन",
+    "gov": "सरकार",
+    "thinktanks": "थिंक टैंक",
+    "polymarket": "पूर्वानुमान",
+    "commodities": "वस्तुएँ",
+    "economic": "आर्थिक संकेतक",
+    "tradePolicy": "व्यापार नीति",
+    "supplyChain": "आपूर्ति श्रृंखला",
+    "finance": "वित्तीय",
+    "tech": "प्रौद्योगिकी",
+    "crypto": "क्रिप्टो",
+    "heatmap": "सेक्टर हीटमैप",
+    "ai": "AI/ML",
+    "layoffs": "छंटनी ट्रैकर",
+    "monitors": "मेरे मॉनिटर",
+    "satelliteFires": "आग",
+    "macroSignals": "बाज़ार रडार",
+    "etfFlows": "BTC ETF ट्रैकर",
+    "stablecoins": "स्टेबलकॉइन्स",
+    "ucdpEvents": "UCDP संघर्ष घटनाएँ",
+    "giving": "वैश्विक दान",
+    "displacement": "UNHCR विस्थापन",
+    "climate": "जलवायु विसंगतियाँ",
+    "populationExposure": "जनसंख्या जोखिम",
+    "securityAdvisories": "सुरक्षा परामर्श",
+    "orefSirens": "इज़राइल सायरन",
+    "telegramIntel": "टेलीग्राम खुफिया",
+    "startups": "स्टार्टअप्स और VC",
+    "vcblogs": "VC अंतर्दृष्टि और लेख",
+    "regionalStartups": "वैश्विक स्टार्टअप समाचार",
+    "unicorns": "यूनिकॉर्न ट्रैकर",
+    "accelerators": "एक्सेलरेटर और डेमो दिवस",
+    "security": "साइबर सुरक्षा",
+    "policy": "AI नीति और विनियमन",
+    "regulation": "AI विनियमन डैशबोर्ड",
+    "hardware": "अर्धचालक और हार्डवेयर",
+    "cloud": "क्लाउड और अवसंरचना",
+    "dev": "डेवलपर समुदाय",
+    "github": "GitHub ट्रेंडिंग",
+    "ipo": "IPO और SPAC",
+    "funding": "फंडिंग और VC",
+    "producthunt": "प्रोडक्ट हंट",
+    "events": "तकनीक कार्यक्रम",
+    "serviceStatus": "सेवा स्थिति",
+    "techReadiness": "तकनीक तत्परता सूचकांक",
+    "gccInvestments": "GCC निवेश",
+    "geoHubs": "भू-राजनीतिक केंद्र",
+    "liveWebcams": "लाइव वेबकैम"
+  },
+  "modals": {
+    "search": {
+      "placeholder": "खोजें या कमांड टाइप करें...",
+      "hint": "खोजें • देश • परतें • पैनल • नेविगेशन • सेटिंग्स",
+      "placeholderTech": "खोजें या कमांड टाइप करें...",
+      "hintTech": "खोजें • कंपनियाँ • AI लैब • परतें • नेविगेशन • सेटिंग्स",
+      "placeholderFinance": "खोजें या कमांड टाइप करें...",
+      "hintFinance": "खोजें • एक्सचेंज • बाज़ार • परतें • नेविगेशन • सेटिंग्स",
+      "recent": "हाल की खोजें",
+      "empty": "डेटा खोजें या कमांड चलाएँ",
+      "noResults": "कोई परिणाम नहीं",
+      "navigate": "नेविगेट",
+      "select": "चुनें",
+      "close": "बंद",
+      "types": {
+        "country": "देश",
+        "news": "समाचार",
+        "hotspot": "हॉटस्पॉट",
+        "market": "बाज़ार",
+        "prediction": "पूर्वानुमान",
+        "conflict": "संघर्ष",
+        "base": "सैन्य अड्डा",
+        "pipeline": "पाइपलाइन",
+        "cable": "समुद्री केबल",
+        "datacenter": "डेटा सेंटर",
+        "earthquake": "भूकंप",
+        "outage": "आउटेज",
+        "nuclear": "परमाणु स्थल",
+        "irradiator": "विकिरणक",
+        "techcompany": "तकनीक कंपनी",
+        "ailab": "AI प्रयोगशाला",
+        "startup": "स्टार्टअप",
+        "techevent": "तकनीक कार्यक्रम",
+        "techhq": "तकनीक मुख्यालय",
+        "accelerator": "एक्सेलरेटर"
+      }
+    },
+    "signal": {
+      "title": "खुफिया निष्कर्ष",
+      "soundAlerts": "ध्वनि अलर्ट",
+      "dismiss": "खारिज करें",
+      "confidence": "विश्वसनीयता",
+      "country": "देश:",
+      "scoreChange": "स्कोर परिवर्तन:",
+      "instabilityLevel": "अस्थिरता स्तर:",
+      "primaryDriver": "प्राथमिक कारक:",
+      "location": "स्थान:",
+      "eventTypes": "घटना प्रकार:",
+      "eventCount": "घटना संख्या:",
+      "eventCountValue": "24 घंटों में {{count}} घटनाएँ",
+      "source": "स्रोत:",
+      "countriesAffected": "प्रभावित देश:",
+      "impactLevel": "प्रभाव स्तर:",
+      "focalPoints": "सहसंबद्ध केंद्र बिंदु",
+      "newsCorrelation": "समाचार सहसंबंध",
+      "viewOnMap": "मानचित्र पर देखें",
+      "whyItMatters": "यह क्यों महत्वपूर्ण है:",
+      "action": "कार्रवाई:",
+      "note": "नोट:",
+      "suppress": "इस शब्द को दबाएँ",
+      "suppressed": "दबाया गया",
+      "predictionLeading": "पूर्वानुमान अग्रणी",
+      "newsLeading": "समाचार अग्रणी",
+      "silentDivergence": "मूक विचलन",
+      "velocitySpike": "वेग वृद्धि",
+      "keywordSpike": "कीवर्ड वृद्धि",
+      "convergence": "अभिसरण",
+      "triangulation": "त्रिकोणीकरण",
+      "flowDrop": "प्रवाह गिरावट",
+      "flowPriceDivergence": "प्रवाह/मूल्य विचलन",
+      "geoConvergence": "भौगोलिक अभिसरण",
+      "marketMove": "बाज़ार गतिविधि स्पष्टीकरण",
+      "sectorCascade": "सेक्टर कैस्केड",
+      "militarySurge": "सैन्य उछाल"
+    },
+    "story": {
+      "generating": "कहानी तैयार हो रही है...",
+      "close": "बंद करें",
+      "shareTitle": "कहानी साझा करें",
+      "save": "सहेजें",
+      "whatsapp": "WhatsApp",
+      "twitter": "X",
+      "linkedin": "LinkedIn",
+      "copyLink": "लिंक",
+      "saved": "सहेजा गया!",
+      "copied": "कॉपी हो गया!",
+      "opening": "खुल रहा है...",
+      "error": "कहानी बनाने में विफल।"
+    },
+    "mobileWarning": {
+      "title": "मोबाइल दृश्य",
+      "description": "आप MENA क्षेत्र पर केंद्रित सरलीकृत मोबाइल संस्करण देख रहे हैं।",
+      "tip": "सुझाव: क्षेत्र बदलने के लिए व्यू बटन (GLOBAL/US/MENA) उपयोग करें।",
+      "dontShowAgain": "फिर न दिखाएँ",
+      "gotIt": "समझ गया"
+    },
+    "downloadBanner": {
+      "title": "डेस्कटॉप उपलब्ध",
+      "description": "नेटिव प्रदर्शन, सुरक्षित स्थानीय की स्टोरेज, ऑफ़लाइन मैप टाइल्स।",
+      "macSilicon": "macOS (Apple Silicon)",
+      "macIntel": "macOS (Intel)",
+      "windows": "Windows (.exe)",
+      "linux": "Linux (.AppImage)",
+      "showAllPlatforms": "सभी प्लेटफ़ॉर्म दिखाएँ",
+      "showLess": "कम दिखाएँ",
+      "dismiss": "खारिज करें"
+    },
+    "runtimeConfig": {
+      "title": "Desktop Configuration",
+      "alertTitle": {
+        "configured": "Desktop settings configured",
+        "needsKeys": "Configure API keys to unlock features",
+        "some": "Some features need API keys"
+      },
+      "openSettings": "Open Settings",
+      "skipSetup": "Skip the setup — a single World Monitor license unlocks everything. Join the waitlist for early access.",
+      "summary": {
+        "desktop": "Desktop mode",
+        "web": "Web mode (read-only, server-managed credentials)",
+        "secrets": "local secrets configured",
+        "available": "features available"
+      },
+      "status": {
+        "ready": "Ready",
+        "staged": "Staged",
+        "needsKeys": "Needs Keys",
+        "invalid": "Invalid",
+        "missing": "Missing",
+        "valid": "Valid",
+        "looksInvalid": "Looks invalid"
+      },
+      "placeholder": {
+        "setSecret": "Set secret",
+        "staged": "Staged (save with OK)"
+      },
+      "help": {
+        "URLHAUS_AUTH_KEY": "Used for both URLhaus and ThreatFox APIs.",
+        "OTX_API_KEY": "Optional enrichment source for the cyber threat layer.",
+        "ABUSEIPDB_API_KEY": "Optional enrichment source for malicious IP reputation.",
+        "FINNHUB_API_KEY": "Real-time stock quotes and market data.",
+        "NASA_FIRMS_API_KEY": "Fire Information for Resource Management System.",
+        "OLLAMA_API_URL": "e.g. http://127.0.0.1:11434 (Ollama) or http://127.0.0.1:1234/v1 (LM Studio) — OpenAI-compatible endpoint.",
+        "OLLAMA_MODEL": "e.g. llama3.1:8b — model tag to use for summarization."
+      }
+    },
+    "settingsWindow": {
+      "validating": "Validating API keys...",
+      "saved": "Settings saved",
+      "failed": "Save failed: {{error}}",
+      "verifyFailed": "Saved verified keys. Failed: {{errors}}",
+      "verboseOn": "Verbose sidecar logging ON (saved)",
+      "verboseOff": "Verbose sidecar logging OFF (saved)",
+      "invokeFail": "Failed to run {{command}}. Check desktop log.",
+      "openLogs": "Opened logs folder",
+      "openApiLog": "Opened API log",
+      "sidecarError": "Could not reach sidecar to toggle verbose mode",
+      "noTraffic": "No traffic recorded yet.",
+      "sidecarUnreachable": "Sidecar not reachable.",
+      "logCleared": "Log cleared.",
+      "worldMonitor": {
+        "tabLabel": "World Monitor",
+        "heroTitle": "One key. Everything included.",
+        "heroDescription": "A single World Monitor license replaces every API key and LLM provider you'd otherwise configure yourself. AI summaries, real-time intelligence, market data, conflict tracking, fire detection, satellite imagery — all powered, all managed, zero setup.",
+        "apiKey": {
+          "title": "License Key",
+          "placeholder": "wm_xxxxxxxxxxxxxxxxxxxxxxxx",
+          "description": "Paste your license to unlock every data source and AI feature instantly.",
+          "statusValid": "LICENSED",
+          "statusMissing": "NO LICENSE"
+        },
+        "dividerOr": "OR",
+        "register": {
+          "title": "Reserve Your Spot",
+          "description": "We're preparing to launch World Monitor licenses. Sign up now and be first in line — early members get priority access and founding-member pricing.",
+          "emailPlaceholder": "your@email.com",
+          "submitBtn": "Join Waitlist",
+          "submitting": "Submitting...",
+          "success": "You're on the list! We'll notify you first.",
+          "alreadyRegistered": "You're already on the waitlist.",
+          "error": "Registration failed. Please try again.",
+          "invalidEmail": "Please enter a valid email address."
+        },
+        "byokTitle": "Or bring your own keys",
+        "byokDescription": "Prefer full control? Head to the API Keys and LLMs tabs to configure each data source and AI provider individually."
+      },
+      "table": {
+        "time": "Time",
+        "method": "Method",
+        "path": "Path",
+        "status": "Status",
+        "duration": "Duration"
+      }
+    },
+    "countryIntel": {
+      "identifying": "Identifying country...",
+      "locating": "Locating region...",
+      "instabilityIndex": "Instability Index",
+      "protests": "protests",
+      "militaryAircraft": "mil. aircraft",
+      "militaryVessels": "mil. vessels",
+      "outages": "outages",
+      "earthquakes": "earthquakes",
+      "loadingIndex": "Loading index...",
+      "loadingMarkets": "Loading prediction markets...",
+      "generatingBrief": "Generating intelligence brief...",
+      "cached": "Cached",
+      "fresh": "Fresh",
+      "noMarkets": "No prediction markets found",
+      "predictionMarkets": "Prediction Markets",
+      "unavailable": "AI brief unavailable — configure GROQ_API_KEY in Settings."
+    },
+    "countryBrief": {
+      "identifying": "Identifying country...",
+      "locating": "Locating region...",
+      "limitedCoverage": "Limited coverage",
+      "instabilityIndex": "Instability Index",
+      "notTracked": "Not tracked — {{country}} is not in the CII tier-1 list",
+      "intelBrief": "Intelligence Brief",
+      "generatingBrief": "Generating intelligence brief...",
+      "topNews": "Top News",
+      "activeSignals": "Active Signals",
+      "timeline": "7-Day Timeline",
+      "predictionMarkets": "Prediction Markets",
+      "loadingMarkets": "Loading prediction markets...",
+      "infrastructure": "Infrastructure Exposure",
+      "briefUnavailable": "AI brief unavailable — configure GROQ_API_KEY in Settings.",
+      "cached": "Cached",
+      "fresh": "Fresh",
+      "noMarkets": "No prediction markets found",
+      "loadingIndex": "Loading index...",
+      "components": {
+        "unrest": "Unrest",
+        "conflict": "Conflict",
+        "security": "Security",
+        "information": "Information"
+      },
+      "signals": {
+        "protests": "protests",
+        "militaryAir": "mil. aircraft",
+        "militarySea": "mil. vessels",
+        "outages": "outages",
+        "earthquakes": "earthquakes",
+        "displaced": "displaced",
+        "climate": "Climate stress",
+        "conflictEvents": "conflict events",
+        "activeStrikes": "active strikes",
+        "aviationDisruptions": "airport disruptions"
+      },
+      "timeAgo": {
+        "m": "{{count}}m ago",
+        "h": "{{count}}h ago",
+        "d": "{{count}}d ago"
+      },
+      "infra": {
+        "pipeline": "Pipelines",
+        "cable": "Undersea Cables",
+        "datacenter": "Data Centers",
+        "base": "Military Bases",
+        "nuclear": "Nuclear Facilities",
+        "port": "Ports"
+      },
+      "levels": {
+        "critical": "Critical",
+        "high": "High",
+        "elevated": "Elevated",
+        "moderate": "Moderate",
+        "normal": "Normal",
+        "low": "Low"
+      },
+      "trends": {
+        "rising": "Rising",
+        "falling": "Falling",
+        "stable": "Stable"
+      },
+      "fallback": {
+        "instabilityIndex": "**Instability Index: {{score}}/100** ({{level}}, {{trend}})",
+        "protestsDetected": "{{count}} active protests detected",
+        "aircraftTracked": "{{count}} military aircraft tracked",
+        "vesselsTracked": "{{count}} military vessels tracked",
+        "activeStrikes": "{{count}} active strikes detected",
+        "internetOutages": "{{count}} internet outages",
+        "recentEarthquakes": "{{count}} recent earthquakes",
+        "stockIndex": "Stock index: {{value}}",
+        "recentHeadlines": "**Recent headlines:**"
+      }
+    }
+  },
+  "components": {
+    "webcams": {
+      "regions": {
+        "iran": "ईरान",
+        "all": "सभी",
+        "mideast": "मध्य पूर्व",
+        "europe": "यूरोप",
+        "americas": "अमेरिका",
+        "asia": "एशिया"
+      }
+    },
+    "monitor": {
+      "placeholder": "कीवर्ड (अल्पविराम से अलग)",
+      "add": "+ मॉनिटर जोड़ें",
+      "addKeywords": "समाचार मॉनिटर करने के लिए कीवर्ड जोड़ें",
+      "noMatches": "{{count}} लेखों में कोई मिलान नहीं",
+      "showingMatches": "{{total}} में से {{count}} मिलान दिखा रहा है",
+      "match": "मिलान",
+      "matches": "मिलान"
+    },
+    "regulation": {
+      "dashboard": "AI विनियमन डैशबोर्ड",
+      "timeline": "समयरेखा",
+      "deadlines": "समय सीमा",
+      "regulations": "विनियमन",
+      "countries": "देश",
+      "recentActions": "हाल की विनियामक कार्रवाइयाँ (पिछले 12 महीने)",
+      "upcomingDeadlines": "आगामी अनुपालन समय सीमा",
+      "activeRegulations": "सक्रिय विनियमन",
+      "proposedRegulations": "प्रस्तावित विनियमन",
+      "globalLandscape": "वैश्विक विनियामक परिदृश्य",
+      "emptyActions": "कोई हाल की विनियामक कार्रवाई नहीं",
+      "emptyDeadlines": "अगले 12 महीनों में कोई अनुपालन समय सीमा नहीं",
+      "keyProvisions": "प्रमुख प्रावधान",
+      "learnMore": "और जानें",
+      "active": "सक्रिय",
+      "proposed": "प्रस्तावित",
+      "updated": "अपडेटेड",
+      "actionsCount": "{{count}} कार्रवाइयाँ",
+      "deadlinesCount": "{{count}} समय सीमा",
+      "days": "दिन",
+      "activeCount": "सक्रिय विनियमन ({{count}})",
+      "proposedCount": "प्रस्तावित विनियमन ({{count}})",
+      "moreProvisions": "+{{count}} और...",
+      "source": "स्रोत",
+      "stances": {
+        "strict": "सख्त",
+        "moderate": "मध्यम",
+        "permissive": "अनुमेय",
+        "undefined": "अपरिभाषित"
+      }
+    },
+    "economic": {
+      "indicators": "संकेतक",
+      "oil": "तेल",
+      "gov": "सरकार",
+      "noData": "कोई आर्थिक डेटा उपलब्ध नहीं",
+      "noOilData": "तेल डेटा उपलब्ध नहीं",
+      "noOilMetrics": "No oil metrics available. Add EIA_API_KEY to enable.",
+      "noSpending": "कोई हाल का सरकारी अनुदान नहीं",
+      "awards": "अनुदान",
+      "noIndicatorData": "No indicator data yet - FRED may be loading",
+      "fredKeyMissing": "FRED API key required — add it in Settings to enable economic indicators",
+      "noOilDataRetry": "Oil data temporarily unavailable - will retry",
+      "vsPreviousWeek": "पिछले सप्ताह की तुलना में",
+      "in": "में",
+      "centralBanks": "केंद्रीय बैंक",
+      "noBisData": "BIS data temporarily unavailable - will retry",
+      "policyRate": "नीति दर",
+      "exchangeRate": "विनिमय दर",
+      "creditToGdp": "ऋण / GDP",
+      "realEer": "वास्तविक EER",
+      "change": "परिवर्तन",
+      "cut": "कटौती",
+      "hike": "वृद्धि",
+      "hold": "यथावत"
+    },
+    "supplyChain": {
+      "chokepoints": "Chokepoints",
+      "shipping": "Shipping",
+      "minerals": "Minerals",
+      "noChokepoints": "Chokepoint data loading...",
+      "noShipping": "Shipping rate data not available",
+      "noMinerals": "Mineral data loading...",
+      "fredKeyMissing": "FRED API key required for shipping rates — add it in Settings. Chokepoints and minerals available without key.",
+      "upstreamUnavailable": "Supply chain data temporarily unavailable — showing cached data",
+      "spikeAlert": "Spike detected — rate significantly above 52-week average (weekly)",
+      "warnings": "warning(s)",
+      "mineral": "Mineral",
+      "topProducers": "Top Producers",
+      "risk": "Risk",
+      "sources": "FRED / NGA / USGS"
+    },
+    "tradePolicy": {
+      "restrictions": "Restrictions",
+      "tariffs": "Tariffs",
+      "flows": "Trade Flows",
+      "barriers": "Barriers",
+      "noRestrictions": "No active trade restrictions",
+      "noTariffData": "No tariff data available",
+      "noFlowData": "No trade flow data available",
+      "noBarriers": "No trade barriers reported",
+      "apiKeyMissing": "WTO API key required — add it in Settings",
+      "upstreamUnavailable": "WTO data temporarily unavailable — showing cached data",
+      "appliedRate": "Applied Rate",
+      "boundRate": "Bound Rate",
+      "exports": "Exports",
+      "imports": "Imports",
+      "yoyChange": "YoY Change",
+      "highTariff": "High",
+      "moderateTariff": "Moderate",
+      "lowTariff": "Low"
+    },
+    "gdelt": {
+      "empty": "No recent articles for this topic"
+    },
+    "geoHubs": {
+      "tooltip": "<strong>Geopolitical Activity Hubs</strong><br>Shows regions with the most news activity.<br><br><em>Hub types:</em><br>• 🏛️ Capitals — World capitals and government centers<br>• ⚔️ Conflict Zones — Active conflict areas<br>• ⚓ Strategic — Chokepoints and key regions<br>• 🏢 Organizations — UN, NATO, IAEA, etc.<br><br><em>Activity levels:</em><br>• <span style=\"color: #ff4444\">High</span> — Breaking news or 70+ score<br>• <span style=\"color: #ff8844\">Elevated</span> — Score 40-69<br>• <span style=\"color: #888\">Low</span> — Score below 40<br><br>Click a hub to zoom to its location.",
+      "noActive": "No active geopolitical hubs",
+      "story": "story",
+      "stories": "stories",
+      "infoTooltip": "<strong>Geopolitical Activity Hubs</strong><br>Shows regions with the most news activity.<br><br><em>Hub types:</em><br>• 🏛️ Capitals — World capitals and government centers<br>• ⚔️ Conflict Zones — Active conflict areas<br>• ⚓ Strategic — Chokepoints and key regions<br>• 🏢 Organizations — UN, NATO, IAEA, etc.<br><br><em>Activity levels:</em><br>• <span style=\"color: {{highColor}}\">High</span> — Breaking news or 70+ score<br>• <span style=\"color: {{elevatedColor}}\">Elevated</span> — Score 40-69<br>• <span style=\"color: {{lowColor}}\">Low</span> — Score below 40<br><br>Click a hub to zoom to its location."
+    },
+    "techHubs": {
+      "tooltip": "<strong>Tech Hub Activity</strong><br>Shows tech hubs with the most news activity.<br><br><em>Activity levels:</em><br>• <span style=\"color: #00ff88\">High</span> — Breaking news or 50+ score<br>• <span style=\"color: #ffc800\">Elevated</span> — Score 20-49<br>• <span style=\"color: #888\">Low</span> — Score below 20<br><br>Click a hub to zoom to its location.",
+      "noActive": "No active tech hubs",
+      "infoTooltip": "<strong>Tech Hub Activity</strong><br>Shows tech hubs with the most news activity.<br><br><em>Activity levels:</em><br>• <span style=\"color: {{highColor}}\">High</span> — Breaking news or 50+ score<br>• <span style=\"color: {{elevatedColor}}\">Elevated</span> — Score 20-49<br>• <span style=\"color: {{lowColor}}\">Low</span> — Score below 20<br><br>Click a hub to zoom to its location."
+    },
+    "predictions": {
+      "tooltip": "<strong>Prediction Markets</strong><br>Real-money forecasting markets:<br><ul><li>Prices reflect crowd probability estimates</li><li>Higher volume = more reliable signal</li><li>Geopolitical and current events focus</li></ul>Source: Polymarket (polymarket.com)",
+      "error": "Failed to load predictions",
+      "yes": "Yes",
+      "no": "No",
+      "vol": "Vol",
+      "closes": "Closes"
+    },
+    "stablecoins": {
+      "pegHealth": "Peg Health",
+      "supplyVolume": "Supply & Volume",
+      "unavailable": "Stablecoin data temporarily unavailable",
+      "token": "Token",
+      "mcap": "MCap",
+      "vol24h": "24h Vol",
+      "chg24h": "24h Chg"
+    },
+    "status": {
+      "dataFeeds": "Data Feeds",
+      "apiStatus": "API Status",
+      "storage": "Storage",
+      "systemStatus": "System Status",
+      "updatedJustNow": "Updated just now",
+      "updatedAt": "Updated {{time}}",
+      "storageUnavailable": "Storage info unavailable"
+    },
+    "playback": {
+      "toggleMode": "प्लेबैक मोड टॉगल करें",
+      "live": "लाइव",
+      "historicalPlayback": "ऐतिहासिक प्लेबैक"
+    },
+    "pizzint": {
+      "title": "Pentagon Pizza Index",
+      "defcon": "DEFCON {{level}}",
+      "updated": "Updated {{timeAgo}}",
+      "tensionsTitle": "Geopolitical Tensions",
+      "source": "Source:",
+      "statusClosed": "CLOSED",
+      "statusSpike": "SPIKE",
+      "statusHigh": "HIGH",
+      "statusElevated": "ELEVATED",
+      "statusNominal": "NOMINAL",
+      "statusQuiet": "QUIET",
+      "justNow": "just now",
+      "minutesAgo": "{{m}}m ago",
+      "hoursAgo": "{{h}}h ago",
+      "defconLabels": {
+        "1": "COCKED PISTOL - MAXIMUM READINESS",
+        "2": "FAST PACE - ARMED FORCES READY",
+        "3": "ROUND HOUSE - INCREASE FORCE READINESS",
+        "4": "DOUBLE TAKE - INCREASED INTELLIGENCE WATCH",
+        "5": "FADE OUT - LOWEST READINESS"
+      }
+    },
+    "strategicPosture": {
+      "elapsed": "बीता समय: {{elapsed}} सेकंड",
+      "clickToView": "मानचित्र पर {{name}} देखने के लिए क्लिक करें",
+      "clickToViewMap": "मानचित्र पर देखने के लिए क्लिक करें",
+      "refresh": "रीफ़्रेश",
+      "units": {
+        "fighters": "लड़ाकू विमान",
+        "tankers": "टैंकर",
+        "awacs": "AWACS",
+        "recon": "टोही",
+        "transport": "परिवहन",
+        "bombers": "बमवर्षक",
+        "drones": "ड्रोन",
+        "aircraft": "विमान",
+        "carriers": "विमानवाहक पोत",
+        "destroyers": "विध्वंसक",
+        "frigates": "फ्रिगेट",
+        "submarines": "पनडुब्बी",
+        "patrol": "गश्ती",
+        "auxiliary": "सहायक",
+        "navalVessels": "नौसैनिक पोत"
+      },
+      "infoTooltip": "<strong>Methodology</strong><p>Aggregates military aircraft and naval vessels by theater.</p><ul><li><strong>Normal:</strong> Baseline activity</li><li><strong>Elevated:</strong> Above threshold (50+ aircraft)</li><li><strong>Critical:</strong> High concentration (100+ aircraft)</li></ul><p><strong>Strike Capable:</strong> Tankers + AWACS + Fighters present in sufficient numbers for sustained operations.</p>",
+      "scanningTheaters": "रंगमंचों की स्कैनिंग",
+      "positions": "विमान स्थितियाँ",
+      "navalVesselsLoading": "नौसैनिक पोत",
+      "theaterAnalysis": "रंगमंच विश्लेषण",
+      "connectingStreams": "लाइव ADS-B और AIS स्ट्रीम से कनेक्ट हो रहा है...",
+      "initialLoadNote": "Initial load takes 30-60 seconds as tracking data accumulates",
+      "acquiringData": "डेटा प्राप्त हो रहा है",
+      "acquiringDesc": "Connecting to ADS-B network for military flight data. This may take 30-60 seconds on first load.",
+      "openSkyAdsb": "OpenSky ADS-B",
+      "aisVesselStream": "AIS Vessel Stream",
+      "retryNow": "अभी पुनः प्रयास करें",
+      "feedRateLimited": "फ़ीड दर सीमित",
+      "rateLimitedDesc": "OpenSky API has request limits. The panel will automatically retry in a few minutes, or you can try again now.",
+      "rateLimitedTip": "Tip: Peak hours (UTC 12:00-20:00) often see higher limits.",
+      "tryAgain": "फिर से प्रयास करें",
+      "badges": {
+        "critical": "गंभीर",
+        "elevated": "बढ़ा",
+        "normal": "सामान्य"
+      },
+      "trendStable": "स्थिर",
+      "domains": {
+        "air": "वायु",
+        "sea": "समुद्र"
+      },
+      "strike": "स्ट्राइक",
+      "staleWarning": "कैश्ड डेटा का उपयोग - लाइव फ़ीड अस्थायी रूप से अनुपलब्ध",
+      "updated": "अपडेटेड:",
+      "theaters": {
+        "iran-theater": "ईरान रंगमंच",
+        "taiwan-theater": "ताइवान जलडमरूमध्य",
+        "baltic-theater": "बाल्टिक रंगमंच",
+        "blacksea-theater": "काला सागर",
+        "korea-theater": "कोरियाई प्रायद्वीप",
+        "south-china-sea": "दक्षिण चीन सागर",
+        "east-med-theater": "पूर्वी भूमध्य सागर",
+        "israel-gaza-theater": "इज़राइल/गाज़ा",
+        "yemen-redsea-theater": "यमन/लाल सागर"
+      }
+    },
+    "countryBrief": {
+      "shareStory": "कहानी साझा करें",
+      "printPdf": "प्रिंट / PDF",
+      "exportData": "डेटा निर्यात",
+      "sourceRef": "स्रोत [{{n}}]"
+    },
+    "relatedAssets": {
+      "pipeline": "Pipeline",
+      "cable": "Cable",
+      "datacenter": "Datacenter",
+      "base": "Base",
+      "nuclear": "Nuclear"
+    },
+    "community": {
+      "joinDiscussion": "Join the Discussion",
+      "openDiscussion": "Open Discussion",
+      "dontShowAgain": "Don't show again"
+    },
+    "threatLabels": {
+      "critical": "गंभीर",
+      "high": "उच्च",
+      "medium": "मध्यम",
+      "low": "निम्न",
+      "info": "सूचना"
+    },
+    "deckgl": {
+      "zoomIn": "ज़ूम इन",
+      "zoomOut": "ज़ूम आउट",
+      "resetView": "दृश्य रीसेट करें",
+      "legend": {
+        "title": "लेजेंड",
+        "startupHub": "Startup Hub",
+        "techHQ": "Tech HQ",
+        "accelerator": "Accelerator",
+        "cloudRegion": "Cloud Region",
+        "datacenter": "Datacenter",
+        "stockExchange": "Stock Exchange",
+        "financialCenter": "Financial Center",
+        "centralBank": "Central Bank",
+        "commodityHub": "Commodity Hub",
+        "waterway": "Waterway",
+        "highAlert": "High Alert",
+        "elevated": "Elevated",
+        "monitoring": "Monitoring",
+        "base": "Base",
+        "nuclear": "Nuclear"
+      },
+      "layerGuide": "परत गाइड",
+      "layersTitle": "परतें",
+      "timeAll": "सभी",
+      "views": {
+        "global": "वैश्विक",
+        "americas": "अमेरिका",
+        "mena": "MENA",
+        "europe": "यूरोप",
+        "asia": "एशिया",
+        "latam": "लैटिन अमेरिका",
+        "africa": "अफ़्रीका",
+        "oceania": "ओशिनिया"
+      },
+      "layers": {
+        "startupHubs": "स्टार्टअप केंद्र",
+        "techHQs": "तकनीक मुख्यालय",
+        "accelerators": "एक्सेलरेटर",
+        "cloudRegions": "क्लाउड क्षेत्र",
+        "aiDataCenters": "AI डेटा केंद्र",
+        "underseaCables": "समुद्री केबल",
+        "internetOutages": "इंटरनेट आउटेज",
+        "cyberThreats": "साइबर खतरे",
+        "techEvents": "तकनीक कार्यक्रम",
+        "naturalEvents": "प्राकृतिक घटनाएँ",
+        "fires": "आग",
+        "intelHotspots": "खुफिया हॉटस्पॉट",
+        "conflictZones": "संघर्ष क्षेत्र",
+        "militaryBases": "सैन्य अड्डे",
+        "nuclearSites": "परमाणु स्थल",
+        "gammaIrradiators": "गामा विकिरणक",
+        "spaceports": "अंतरिक्ष केंद्र",
+        "pipelines": "पाइपलाइन",
+        "militaryActivity": "सैन्य गतिविधि",
+        "shipTraffic": "जहाज यातायात",
+        "flightDelays": "उड़ान विलंब",
+        "protests": "विरोध प्रदर्शन",
+        "ucdpEvents": "UCDP घटनाएँ",
+        "displacementFlows": "विस्थापन प्रवाह",
+        "climateAnomalies": "जलवायु विसंगतियाँ",
+        "weatherAlerts": "मौसम चेतावनी",
+        "strategicWaterways": "सामरिक जलमार्ग",
+        "economicCenters": "आर्थिक केंद्र",
+        "criticalMinerals": "महत्वपूर्ण खनिज",
+        "stockExchanges": "शेयर बाज़ार",
+        "financialCenters": "वित्तीय केंद्र",
+        "centralBanks": "केंद्रीय बैंक",
+        "commodityHubs": "वस्तु केंद्र",
+        "gulfInvestments": "GCC निवेश",
+        "tradeRoutes": "व्यापार मार्ग",
+        "iranAttacks": "ईरान हमले",
+        "dayNight": "दिन/रात"
+      },
+      "tooltip": {
+        "earthquake": "Earthquake",
+        "militaryAircraft": "Military Aircraft",
+        "vesselCluster": "Vessel Cluster",
+        "vessels": "vessels",
+        "flightCluster": "Flight Cluster",
+        "aircraft": "aircraft",
+        "protest": "Protest",
+        "protestsCount": "{{count}} protests",
+        "techHQsCount": "{{count}} tech HQs",
+        "techEventsCount": "{{count}} tech events",
+        "dataCentersCount": "{{count}} data centers",
+        "underseaCable": "Undersea Cable",
+        "pipeline": "Pipeline",
+        "conflictZone": "Conflict Zone",
+        "naturalEvent": "Natural Event",
+        "financialCenter": "financial center",
+        "port": "Port",
+        "disruption": "Disruption",
+        "advisory": "Advisory",
+        "repairShip": "Repair Ship",
+        "internetOutage": "Internet Outage",
+        "medium": "medium",
+        "news": "News",
+        "undisclosed": "Undisclosed",
+        "stake": "stake"
+      },
+      "layerHelp": {
+        "title": "Map Layers Guide",
+        "labels": {
+          "countries": "Countries",
+          "timeRecent": "1H/6H/24H",
+          "timeExtended": "7D/30D/ALL",
+          "sanctions": "Sanctions",
+          "shipping": "Shipping"
+        },
+        "sections": {
+          "techEcosystem": "Tech Ecosystem",
+          "infrastructure": "Infrastructure",
+          "naturalEconomic": "Natural & Economic",
+          "financeCore": "Finance Core",
+          "infrastructureRisk": "Infrastructure & Risk",
+          "macroContext": "Macro Context",
+          "timeFilter": "Time Filter (top-right)",
+          "geopolitical": "Geopolitical",
+          "militaryStrategic": "Military & Strategic",
+          "transport": "Transport",
+          "labels": "Labels",
+          "overlays": "Overlays & Labels"
+        },
+        "descriptions": {
+          "techStartupHubs": "Major startup ecosystems (SF, NYC, London, etc.)",
+          "techCloudRegions": "AWS, Azure, GCP data center regions",
+          "techHQs": "Headquarters of major tech companies",
+          "techAccelerators": "Y Combinator, Techstars, 500 Startups locations",
+          "infraCables": "Major undersea fiber optic cables (internet backbone)",
+          "infraDatacenters": "AI compute clusters >=10,000 GPUs",
+          "infraOutages": "Internet blackouts and service disruptions",
+          "naturalEventsTech": "Earthquakes, storms, fires (may affect data centers)",
+          "weatherAlerts": "Severe weather alerts",
+          "economicCenters": "Stock exchanges & central banks",
+          "countriesOverlay": "Country name overlays",
+          "financeExchanges": "Major global exchanges by market tier",
+          "financeCenters": "Global and regional finance hubs",
+          "financeCentralBanks": "Monetary policy institutions worldwide",
+          "financeCommodityHubs": "Key exchanges, ports, and refining hubs",
+          "financeCables": "Major undersea fiber routes tied to market infrastructure",
+          "financePipelines": "Oil/gas pipeline routes affecting energy markets",
+          "financeOutages": "Internet disruptions that can impact market operations",
+          "financeCyberThreats": "Security events around financial infrastructure",
+          "macroWaterways": "Strategic chokepoints for commodity shipping",
+          "weatherAlertsMarket": "Severe weather events with market relevance",
+          "naturalEventsMacro": "Earthquakes, fires, floods, and other natural disruptions",
+          "timeRecent": "Filter time-based data to recent hours",
+          "timeExtended": "Show data from past week, month, or all time",
+          "geoConflicts": "Active war zones (Ukraine, Gaza, etc.) with boundaries",
+          "geoHotspots": "Tension regions - color-coded by news activity level",
+          "geoSanctions": "Countries under US/EU/UN economic sanctions",
+          "geoProtests": "Civil unrest, demonstrations (time-filtered)",
+          "militaryBases": "US/NATO, China, Russia military installations (150+)",
+          "militaryNuclear": "Power plants, enrichment, weapons facilities",
+          "militaryIrradiators": "Industrial gamma irradiator facilities",
+          "militaryActivity": "Live military aircraft and vessel tracking",
+          "infraCablesFull": "Major undersea fiber optic cables (20 backbone routes)",
+          "infraPipelinesFull": "Oil/gas pipelines (Nord Stream, TAPI, etc.)",
+          "infraDatacentersFull": "AI compute clusters >=10,000 GPUs only",
+          "transportShipping": "Live vessel tracking via AIS (ship positions)",
+          "transportDelays": "Airport delays and ground stops (FAA)",
+          "naturalEventsFull": "Earthquakes (USGS) + storms, fires, volcanoes, floods (NASA EONET)",
+          "firesFull": "Active wildfires and fire perimeters (NASA FIRMS)",
+          "climateAnomalies": "Temperature and precipitation anomalies",
+          "waterwaysLabels": "Strategic chokepoint labels",
+          "geoUcdpEvents": "Uppsala Conflict Data Program armed conflict events",
+          "geoDisplacement": "Refugee and displacement flow patterns",
+          "militarySpaceports": "Rocket launch sites and space facilities",
+          "infraCyberThreats": "Cyber attacks and security events",
+          "mineralsFull": "Strategic mineral deposits and mining sites",
+          "techCyberThreats": "Cyber attacks and security events",
+          "techEvents": "Major tech conferences and events",
+          "techFires": "Active wildfires near tech infrastructure",
+          "financeGulfInvestments": "GCC sovereign wealth fund investments and FDI",
+          "tradeRoutes": "Major global shipping lanes connecting ports through strategic chokepoints",
+          "dayNight": "Real-time solar terminator showing day and night zones"
+        },
+        "notes": {
+          "timeAffects": "Affects: Earthquakes, Weather, Protests, Outages"
+        }
+      }
+    },
+    "cii": {
+      "shareStory": "कहानी साझा करें",
+      "noSignals": "कोई अस्थिरता संकेत नहीं मिले",
+      "infoTooltip": "<strong>Methodology</strong><ul><li><strong>U</strong>nrest: civil disorder & protests</li><li><strong>C</strong>onflict: armed conflict intensity</li><li><strong>S</strong>ecurity: military flights/vessels over territory</li><li><strong>I</strong>nformation: news velocity and focal point correlation</li><li>Hotspot proximity boost (strategic locations)</li></ul><em>U:C:S:I values show component scores.</em> Focal Point Detection correlates news entities with map signals for accurate scoring."
+    },
+    "insights": {
+      "noStories": "अभी तक कोई ब्रेकिंग या बहु-स्रोत कहानियाँ नहीं",
+      "step": "चरण {{step}}/{{total}}",
+      "waitingForData": "समाचार डेटा की प्रतीक्षा...",
+      "rankingStories": "महत्वपूर्ण कहानियों की रैंकिंग...",
+      "analyzingSentiment": "भावना विश्लेषण...",
+      "generatingBrief": "विश्व संक्षिप्त तैयार हो रहा है...",
+      "infoTooltip": "<strong>AI-Powered Analysis</strong><br>• <strong>World Brief</strong>: AI summary (Groq/OpenRouter)<br>• <strong>Sentiment</strong>: News tone analysis<br>• <strong>Velocity</strong>: Fast-moving stories<br>• <strong>Focal Points</strong>: Correlates news entities with map signals (military, protests, outages)<br><em>Desktop only • Powered by Llama 3.3 + Focal Point Detection</em>",
+      "settingsTitle": "सेटिंग्स",
+      "sectionMap": "मानचित्र",
+      "sectionAi": "AI विश्लेषण",
+      "sectionStreaming": "स्ट्रीमिंग",
+      "streamQualityLabel": "वीडियो गुणवत्ता",
+      "streamQualityDesc": "सभी लाइव स्ट्रीम की गुणवत्ता सेट करें (कम = बैंडविड्थ बचत)",
+      "mapFlashLabel": "लाइव इवेंट पल्स",
+      "mapFlashDesc": "ब्रेकिंग न्यूज़ आने पर मानचित्र पर स्थान फ्लैश करें",
+      "aiFlowTitle": "सेटिंग्स",
+      "aiFlowCloudLabel": "Cloud AI (Groq & OpenRouter)",
+      "aiFlowCloudDesc": "Send headlines to cloud for AI summarization (recommended)",
+      "aiFlowBrowserLabel": "Browser Local Model",
+      "aiFlowBrowserDesc": "Run AI locally in your browser",
+      "aiFlowBrowserWarn": "Downloads ~250 MB of model data to your browser",
+      "aiFlowOllamaCta": "Want fully local AI?",
+      "aiFlowOllamaCtaDesc": "Download the desktop app for Ollama support",
+      "aiFlowDownloadDesktop": "Download Desktop App →",
+      "aiFlowStatusActive": "Cloud AI active",
+      "aiFlowStatusCloudAndBrowser": "Cloud AI + Browser model active",
+      "aiFlowStatusBrowserOnly": "Browser model only",
+      "aiFlowStatusDisabled": "No AI providers enabled",
+      "insightsDisabledTitle": "AI विश्लेषण अक्षम है",
+      "insightsDisabledHint": "मानचित्र हेडर में सेटिंग्स गियर से प्रदाता सक्षम करें"
+    },
+    "cascade": {
+      "noImpacts": "No country impacts detected",
+      "filters": {
+        "cables": "Cables",
+        "pipelines": "Pipelines",
+        "ports": "Ports",
+        "chokepoints": "Chokepoints"
+      },
+      "filterType": {
+        "cable": "cable",
+        "pipeline": "pipeline",
+        "port": "port",
+        "chokepoint": "chokepoint",
+        "country": "country"
+      },
+      "selectPrompt": "Select {{type}}...",
+      "analyzeImpact": "Analyze Impact",
+      "impactLevels": {
+        "critical": "critical",
+        "high": "high",
+        "medium": "medium",
+        "low": "low"
+      },
+      "capacityPercent": "{{percent}}% capacity",
+      "noCountryImpacts": "No country impacts detected",
+      "alternativeRoutes": "Alternative Routes",
+      "countriesAffected": "Countries Affected ({{count}})",
+      "links": "links",
+      "selectInfrastructureHint": "Select infrastructure to analyze cascade impact",
+      "infoTooltip": "<strong>Cascade Analysis</strong> Models infrastructure dependencies:<ul><li>Subsea cables, pipelines, ports, chokepoints</li><li>Select infrastructure to simulate failure</li><li>Shows affected countries and capacity loss</li><li>Identifies redundant routes</li></ul>Data from TeleGeography and industry sources."
+    },
+    "strategicRisk": {
+      "noRisks": "No significant risks detected",
+      "levels": {
+        "critical": "Critical",
+        "elevated": "Elevated",
+        "moderate": "Moderate",
+        "low": "Low"
+      },
+      "trend": "Trend",
+      "trends": {
+        "escalating": "Escalating",
+        "deEscalating": "De-escalating",
+        "stable": "Stable"
+      },
+      "insufficientData": "Insufficient Data",
+      "unableToAssess": "Unable to assess risk level.",
+      "enableDataSources": "Enable data sources to begin monitoring.",
+      "requiredDataSources": "Required Data Sources",
+      "optionalSources": "Optional Sources",
+      "enableCoreFeeds": "Enable Core Feeds",
+      "waitingForData": "Waiting for data...",
+      "refresh": "Refresh",
+      "learningMode": "Learning Mode - {{minutes}}m until reliable",
+      "noData": "no data",
+      "enable": "Enable",
+      "convergenceMetric": "Convergence",
+      "ciiDeviation": "CII Deviation",
+      "infraEvents": "Infra Events",
+      "highAlerts": "High Alerts",
+      "topRisks": "Top Risks",
+      "recentAlerts": "Recent Alerts ({{count}})",
+      "updated": "Updated: {{time}}",
+      "time": {
+        "justNow": "just now",
+        "minutesAgo": "{{count}}m ago",
+        "hoursAgo": "{{count}}h ago"
+      },
+      "infoTooltip": "<strong>Methodology</strong> Composite score (0-100) blending:<ul><li>50% Country Instability (top 5 weighted)</li><li>30% Geographic convergence zones</li><li>20% Infrastructure incidents</li></ul>Auto-refreshes every 5 minutes."
+    },
+    "techEvents": {
+      "loading": "Loading tech events...",
+      "noEvents": "No events to display",
+      "showOnMap": "Show on map",
+      "moreInfo": "More info",
+      "retry": "Retry",
+      "upcoming": "Upcoming",
+      "conferences": "Conferences",
+      "earnings": "Earnings",
+      "all": "All",
+      "conferencesCount": "{{count}} conferences",
+      "onMap": "{{count}} on map",
+      "techmemeEvents": "Techmeme Events ↗",
+      "today": "TODAY",
+      "soon": "SOON"
+    },
+    "techReadiness": {
+      "internetUsers": "Internet Users",
+      "mobileSubscriptions": "Mobile Subscriptions",
+      "rdSpending": "R&D Spending",
+      "fetchingData": "Fetching World Bank Data",
+      "internetUsersIndicator": "Internet Users",
+      "mobileSubscriptionsIndicator": "Mobile Subscriptions",
+      "broadbandAccess": "Broadband Access",
+      "rdExpenditure": "R&D Expenditure",
+      "analyzingCountries": "Analyzing 200+ countries...",
+      "source": "Source: World Bank",
+      "updated": "Updated: {{date}}",
+      "infoTooltip": "<strong>Global Tech Readiness</strong><br>Composite score (0-100) based on World Bank data:<br><br><strong>Metrics shown:</strong><br>🌐 Internet Users (% of population)<br>📱 Mobile Subscriptions (per 100 people)<br>🔬 R&D Expenditure (% of GDP)<br><br><strong>Weights:</strong> R&D (35%), Internet (30%), Broadband (20%), Mobile (15%)<br><br><em>— = No recent data available</em><br><em>Source: World Bank Open Data (2019-2024)</em>"
+    },
+    "populationExposure": {
+      "noData": "No exposure data available",
+      "totalAffected": "Total Affected",
+      "affectedCount": "{{count}} affected",
+      "radiusKm": "{{km}}km radius",
+      "infoTooltip": "<strong>Population Exposure Estimates</strong> Estimated population within event impact radius. Based on WorldPop country density data.<ul><li>Conflict: 50km radius</li><li>Earthquake: 100km radius</li><li>Flood: 100km radius</li><li>Wildfire: 30km radius</li></ul>"
+    },
+    "securityAdvisories": {
+      "loading": "Fetching travel advisories...",
+      "noMatching": "No advisories match this filter",
+      "critical": "Critical",
+      "health": "Health",
+      "sources": "US State Dept, AU DFAT, UK FCDO, NZ MFAT, CDC, ECDC, WHO, US Embassies",
+      "refresh": "Refresh",
+      "levels": {
+        "doNotTravel": "Do Not Travel",
+        "reconsider": "Reconsider Travel",
+        "caution": "Exercise Caution",
+        "normal": "Normal",
+        "info": "Info"
+      },
+      "time": {
+        "justNow": "just now",
+        "minutesAgo": "{{count}}m ago",
+        "hoursAgo": "{{count}}h ago",
+        "daysAgo": "{{count}}d ago"
+      },
+      "infoTooltip": "<strong>Security Advisories</strong><br>Travel advisories and security alerts from government foreign affairs agencies:<br><br><strong>Sources:</strong><br>🇺🇸 US State Dept Travel Advisories<br>🇦🇺 AU DFAT Smartraveller<br>🇬🇧 UK FCDO Travel Advice<br>🇳🇿 NZ MFAT SafeTravel<br><br><strong>Levels:</strong><br>🟥 Do Not Travel<br>🟧 Reconsider Travel<br>🟨 Exercise Caution<br>🟩 Normal Precautions"
+    },
+    "orefSirens": {
+      "checking": "Checking siren alerts...",
+      "noAlerts": "No active sirens — all clear",
+      "notConfigured": "Sirens service not configured",
+      "activeSirens": "{{count}} active siren(s)",
+      "area": "Area",
+      "time": "Time",
+      "justNow": "just now",
+      "historyCount": "{{count}} alerts in last 24h",
+      "infoTooltip": "<strong>Israel Sirens</strong><br>Real-time rocket and missile siren alerts from Israel Home Front Command.<br><br>Data is polled every 10 seconds. A pulsing red indicator means active sirens are sounding."
+    },
+    "satelliteFires": {
+      "noData": "No fire data available",
+      "region": "Region",
+      "fires": "Fires",
+      "high": "High",
+      "total": "Total",
+      "never": "never",
+      "time": {
+        "justNow": "just now",
+        "minutesAgo": "{{count}}m ago",
+        "hoursAgo": "{{count}}h ago"
+      },
+      "infoTooltip": "NASA FIRMS VIIRS satellite thermal detections across monitored conflict regions. High-intensity = brightness >360K & confidence >80%."
+    },
+    "ucdpEvents": {
+      "stateBased": "State-Based",
+      "nonState": "Non-State",
+      "oneSided": "One-Sided",
+      "country": "Country",
+      "deaths": "Deaths",
+      "date": "Date",
+      "actors": "Actors",
+      "deathsCount": "{{count}} deaths",
+      "moreNotShown": "{{count}} more events not shown",
+      "noEvents": "No events in this category",
+      "infoTooltip": "<strong>UCDP Georeferenced Events</strong> Event-level conflict data from Uppsala University.<ul><li><strong>State-Based</strong>: Government vs rebel group</li><li><strong>Non-State</strong>: Armed group vs armed group</li><li><strong>One-Sided</strong>: Violence against civilians</li></ul>Deaths shown as best estimate (low-high range). ACLED duplicates are filtered out automatically."
+    },
+    "giving": {
+      "activityIndex": "Activity Index",
+      "trend": "Trend",
+      "estDailyFlow": "Est. Daily Flow",
+      "cryptoDaily": "Crypto Daily",
+      "tabs": {
+        "platforms": "Platforms",
+        "categories": "Categories",
+        "crypto": "Crypto",
+        "institutional": "Institutional"
+      },
+      "platform": "Platform",
+      "dailyVol": "Daily Vol.",
+      "velocity": "Velocity",
+      "freshness": "Data",
+      "category": "Category",
+      "share": "Share",
+      "trending": "TREND",
+      "dailyInflow": "24h Inflow",
+      "wallets": "Wallets",
+      "ofTotal": "% of Total",
+      "topReceivers": "Top Receivers",
+      "oecdOda": "OECD ODA",
+      "cafIndex": "CAF Index",
+      "candidGrants": "Candid Grants",
+      "dataLag": "Data Lag",
+      "infoTooltip": "<strong>Global Giving Activity Index</strong> Composite index tracking personal giving across crowdfunding platforms and crypto wallets.<ul><li><strong>Platforms</strong>: GoFundMe, GlobalGiving, JustGiving campaign sampling</li><li><strong>Crypto</strong>: On-chain charity wallet inflows (Endaoment, Giving Block)</li><li><strong>Institutional</strong>: OECD ODA, CAF World Giving Index, Candid grants</li></ul>Index is directional (not exact dollar amounts). Combines live sampling with published annual reports."
+    },
+    "displacement": {
+      "noData": "No data",
+      "refugees": "Refugees",
+      "asylumSeekers": "Asylum Seekers",
+      "idps": "IDPs",
+      "total": "Total",
+      "origins": "Origins",
+      "hosts": "Hosts",
+      "badges": {
+        "crisis": "CRISIS",
+        "high": "HIGH",
+        "elevated": "ELEVATED"
+      },
+      "country": "Country",
+      "status": "Status",
+      "count": "Count",
+      "infoTooltip": "<strong>UNHCR Displacement Data</strong> Global refugee, asylum seeker, and IDP counts from UNHCR.<ul><li><strong>Origins</strong>: Countries people flee FROM</li><li><strong>Hosts</strong>: Countries hosting refugees</li><li>Crisis badges: >1M | High: >500K displaced</li></ul>Data updates yearly. CC BY 4.0 license."
+    },
+    "climate": {
+      "noAnomalies": "No significant anomalies detected",
+      "zone": "Zone",
+      "temp": "Temp",
+      "precip": "Precip",
+      "severityLabel": "Severity",
+      "severity": {
+        "extreme": "EXTREME",
+        "moderate": "MODERATE",
+        "normal": "NORMAL"
+      },
+      "infoTooltip": "<strong>Climate Anomaly Monitor</strong> Temperature and precipitation deviations from 30-day baseline. Data from Open-Meteo (ERA5 reanalysis).<ul><li><strong>Extreme</strong>: >5°C or >80mm/day deviation</li><li><strong>Moderate</strong>: >3°C or >40mm/day deviation</li></ul>Monitors 15 conflict/disaster-prone zones."
+    },
+    "newsPanel": {
+      "close": "बंद करें",
+      "summarize": "इस पैनल का सारांश दें",
+      "generatingSummary": "सारांश तैयार हो रहा है...",
+      "sources": "{{count}} स्रोत",
+      "relatedAssetsNear": "{{location}} के पास संबंधित संपत्तियाँ"
+    },
+    "export": {
+      "exportData": "डेटा निर्यात"
+    },
+    "runtimeConfig": {
+      "getApiKey": "API कुंजी प्राप्त करें"
+    },
+    "breakingNews": {
+      "critical": "गंभीर",
+      "high": "उच्च",
+      "dismiss": "खारिज करें",
+      "enableNotifications": "डेस्कटॉप सूचनाएँ सक्षम करें"
+    },
+    "intelligenceFindings": {
+      "breakingAlerts": "ब्रेकिंग अलर्ट",
+      "popupAlerts": "नए अलर्ट पॉप अप करें",
+      "badgeTitle": "खुफिया निष्कर्ष",
+      "title": "खुफिया निष्कर्ष",
+      "none": "कोई हाल के खुफिया निष्कर्ष नहीं",
+      "monitoring": "निगरानी",
+      "scanning": "सहसंबंध और विसंगतियों की स्कैनिंग...",
+      "reviewRecommended": "{{count}} खुफिया निष्कर्ष - समीक्षा अनुशंसित",
+      "count": "{{count}} खुफिया निष्कर्ष",
+      "detected": "{{count}} पता चला",
+      "critical": "{{count}} गंभीर",
+      "highPriority": "{{count}} उच्च प्राथमिकता",
+      "more": "+{{count}} और निष्कर्ष",
+      "all": "सभी खुफिया निष्कर्ष ({{count}})",
+      "priority": {
+        "critical": "गंभीर",
+        "high": "उच्च",
+        "medium": "मध्यम",
+        "low": "निम्न"
+      },
+      "insights": {
+        "criticalDestabilization": "गंभीर अस्थिरता - तत्काल ध्यान आवश्यक",
+        "significantShift": "महत्वपूर्ण बदलाव - निकट निगरानी करें",
+        "developingSituation": "विकासशील स्थिति - वृद्धि के लिए ट्रैक करें",
+        "convergence": "क्षेत्र में कई घटनाएँ एकत्रित",
+        "cascade": "अवसंरचना व्यवधान फैल रहा है",
+        "review": "परिस्थितिजन्य जागरूकता के लिए समीक्षा करें"
+      },
+      "time": {
+        "justNow": "अभी",
+        "minutesAgo": "{{count}} मिनट पहले",
+        "hoursAgo": "{{count}} घंटे पहले",
+        "daysAgo": "{{count}} दिन पहले"
+      }
+    },
+    "countryTimeline": {
+      "now": "अभी",
+      "noEventsIn7Days": "7 दिनों में कोई घटना नहीं"
+    },
+    "gdeltIntel": {
+      "infoTooltip": "<strong>GDELT Intelligence</strong> Real-time global news monitoring:<ul><li>Curated topic categories (conflicts, cyber, etc.)</li><li>Articles from 100+ languages translated</li><li>Updates every 15 minutes</li></ul>Source: GDELT Project (gdeltproject.org)"
+    },
+    "telegramIntel": {
+      "infoTooltip": "Real-time signals from monitored Telegram OSINT channels",
+      "loading": "Connecting to Telegram relay...",
+      "empty": "No messages available",
+      "disabled": "Telegram relay not active",
+      "filterAll": "All",
+      "filterBreaking": "Breaking",
+      "filterConflict": "Conflict",
+      "filterAlerts": "Alerts",
+      "filterOsint": "OSINT",
+      "filterPolitics": "Politics",
+      "filterMiddleeast": "Middle East"
+    },
+    "investments": {
+      "infoTooltip": "Database of Saudi Arabia and UAE foreign direct investments in global critical infrastructure. Click a row to fly to the investment on the map.",
+      "searchPlaceholder": "Search assets, countries, entities…",
+      "allCountries": "All Countries",
+      "saudiArabia": "Saudi Arabia",
+      "uae": "UAE",
+      "allSectors": "All Sectors",
+      "allEntities": "All Entities",
+      "allStatuses": "All Statuses",
+      "operational": "Operational",
+      "underConstruction": "Under Construction",
+      "announced": "Announced",
+      "rumoured": "Rumoured",
+      "divested": "Divested",
+      "asset": "Asset",
+      "country": "Country",
+      "sector": "Sector",
+      "status": "Status",
+      "investment": "Investment",
+      "year": "Year",
+      "noMatch": "No investments match filters",
+      "undisclosed": "Undisclosed",
+      "sectors": {
+        "ports": "Ports",
+        "pipelines": "Pipelines",
+        "energy": "Energy",
+        "datacenters": "Data Centers",
+        "airports": "Airports",
+        "railways": "Railways",
+        "telecoms": "Telecoms",
+        "water": "Water",
+        "logistics": "Logistics",
+        "mining": "Mining",
+        "realEstate": "Real Estate",
+        "manufacturing": "Manufacturing"
+      }
+    },
+    "prediction": {
+      "infoTooltip": "<strong>Prediction Markets</strong> Real-money forecasting markets:<ul><li>Prices reflect crowd probability estimates</li><li>Higher volume = more reliable signal</li><li>Geopolitical and current events focus</li></ul>Source: Polymarket (polymarket.com)"
+    },
+    "etfFlows": {
+      "unavailable": "ETF data temporarily unavailable",
+      "rateLimited": "ETF data temporarily unavailable (rate limited) — retrying shortly",
+      "netFlow": "Net Flow",
+      "estFlow": "Est. Flow",
+      "totalVol": "Total Vol",
+      "etfs": "ETFs",
+      "netInflow": "NET INFLOW",
+      "netOutflow": "NET OUTFLOW",
+      "table": {
+        "ticker": "Ticker",
+        "issuer": "Issuer",
+        "estFlow": "Est. Flow",
+        "volume": "Volume",
+        "change": "Change"
+      }
+    },
+    "macroSignals": {
+      "overall": "Overall",
+      "verdict": {
+        "buy": "BUY",
+        "cash": "CASH"
+      },
+      "bullish": "{{count}}/{{total}} bullish",
+      "signals": {
+        "liquidity": "Liquidity",
+        "flow": "Flow",
+        "regime": "Regime",
+        "btcTrend": "BTC Trend",
+        "hashRate": "Hash Rate",
+        "mining": "Mining",
+        "fearGreed": "Fear & Greed"
+      }
+    },
+    "panel": {
+      "showMethodologyInfo": "पद्धति जानकारी दिखाएँ",
+      "dragToResize": "आकार बदलने के लिए खींचें (रीसेट के लिए डबल-क्लिक)",
+      "openSettings": "सेटिंग्स खोलें"
+    },
+    "languageSelector": {
+      "selectLanguage": "भाषा चुनें"
+    },
+    "serviceStatus": {
+      "checkingServices": "Checking services...",
+      "allOperational": "All services operational",
+      "ok": "OK",
+      "degraded": "Degraded",
+      "outage": "Outage",
+      "backendUnavailable": "Desktop local backend unavailable. Falling back to cloud API.",
+      "desktopReadiness": "Desktop readiness",
+      "acceptanceChecks": "Acceptance checks: {{ready}}/{{total}} ready · key-backed features {{available}}/{{featureTotal}}",
+      "nonParityFallbacks": "Non-parity fallbacks ({{count}})",
+      "categories": {
+        "all": "All",
+        "cloud": "Cloud",
+        "dev": "Dev Tools",
+        "comm": "Comms",
+        "ai": "AI",
+        "saas": "SaaS"
+      }
+    },
+    "verification": {
+      "title": "सूचना सत्यापन चेकलिस्ट",
+      "hint": "Bellingcat के OSH फ्रेमवर्क पर आधारित",
+      "verdicts": {
+        "verified": "सत्यापित",
+        "likely": "संभवतः प्रामाणिक",
+        "uncertain": "अनिश्चित",
+        "unreliable": "अविश्वसनीय"
+      },
+      "notesTitle": "सत्यापन नोट्स",
+      "noNotes": "कोई नोट नहीं जोड़ा गया",
+      "addNotePlaceholder": "सत्यापन नोट जोड़ें...",
+      "add": "जोड़ें",
+      "resetChecklist": "चेकलिस्ट रीसेट करें",
+      "checks": {
+        "recency": "हाल का टाइमस्टैम्प पुष्ट",
+        "geolocation": "स्थान सत्यापित",
+        "source": "प्राथमिक स्रोत पहचाना गया",
+        "crossref": "अन्य स्रोतों से क्रॉस-रेफ़रेंस किया गया",
+        "noAi": "कोई AI उत्पादन कलाकृतियाँ नहीं",
+        "noRecrop": "पुनर्चक्रित/पुरानी फुटेज नहीं",
+        "metadata": "मेटाडेटा सत्यापित",
+        "context": "संदर्भ स्थापित"
+      }
+    },
+    "liveNews": {
+      "retry": "Retry",
+      "notLive": "{{name}} is not currently live",
+      "cannotEmbed": "{{name}} cannot be embedded in this app (YouTube {{code}})",
+      "botCheck": "YouTube is requesting sign-in to play {{name}}",
+      "signInToYouTube": "Sign in to YouTube",
+      "openOnYouTube": "Open on YouTube",
+      "manage": "Manage channels",
+      "addChannel": "Add channel",
+      "remove": "Remove",
+      "youtubeHandle": "YouTube handle (e.g. @Channel)",
+      "youtubeHandleOrUrl": "YouTube handle or URL",
+      "displayName": "Display name (optional)",
+      "openPanelSettings": "Panel display settings",
+      "channelSettings": "Channel Settings",
+      "save": "Save",
+      "cancel": "Cancel",
+      "confirmDelete": "Delete this channel?",
+      "confirmTitle": "Confirm",
+      "restoreDefaults": "Restore default channels",
+      "availableChannels": "Available channels",
+      "customChannel": "Custom channel",
+      "regionNorthAmerica": "North America",
+      "regionEurope": "Europe",
+      "regionLatinAmerica": "Latin America",
+      "regionAsia": "Asia",
+      "regionMiddleEast": "Middle East",
+      "regionAfrica": "Africa",
+      "invalidHandle": "Enter a valid YouTube handle (e.g. @ChannelName)",
+      "channelNotFound": "YouTube channel not found",
+      "verifying": "Verifying…"
+    }
+  },
+  "popups": {
+    "startDate": "आरंभ तिथि",
+    "endDate": "समाप्ति तिथि",
+    "magnitude": "परिमाण",
+    "depth": "गहराई",
+    "intensity": "तीव्रता",
+    "type": "प्रकार",
+    "status": "स्थिति",
+    "severity": "गंभीरता",
+    "location": "स्थान",
+    "coordinates": "निर्देशांक",
+    "casualties": "हताहत",
+    "displaced": "विस्थापित",
+    "belligerents": "युद्धरत पक्ष",
+    "keyDevelopments": "प्रमुख विकास",
+    "unknown": "अज्ञात",
+    "source": "स्रोत",
+    "target": "लक्ष्य",
+    "events": "घटनाएँ",
+    "impact": "प्रभाव",
+    "capacity": "क्षमता",
+    "alerts": "सक्रिय चेतावनियाँ",
+    "updated": "अपडेटेड",
+    "common": {
+      "start": "आरंभ",
+      "end": "समाप्ति",
+      "updated": "अपडेटेड"
+    },
+    "conflict": {
+      "title": "संघर्ष क्षेत्र"
+    },
+    "earthquake": {
+      "levels": {
+        "major": "प्रमुख",
+        "moderate": "मध्यम",
+        "minor": "लघु"
+      }
+    },
+    "base": {
+      "types": {
+        "us-nato": "US/NATO",
+        "china": "CHINA",
+        "russia": "RUSSIA"
+      }
+    },
+    "protest": {
+      "acledVerified": "ACLED (verified)",
+      "gdelt": "GDELT",
+      "riots": "Riots",
+      "highSeverity": "High Severity"
+    },
+    "flight": {
+      "groundStop": "GROUND STOP",
+      "groundDelay": "GROUND DELAY PROGRAM",
+      "departureDelay": "DEPARTURE DELAYS",
+      "arrivalDelay": "ARRIVAL DELAYS",
+      "delaysReported": "DELAYS REPORTED",
+      "closure": "AIRPORT CLOSURE",
+      "delays": "DELAYS",
+      "avgDelay": "AVG DELAY",
+      "cancelled": "CANCELLED",
+      "sources": {
+        "faa": "FAA ASWS",
+        "eurocontrol": "Eurocontrol",
+        "computed": "Computed"
+      },
+      "regions": {
+        "americas": "Americas",
+        "europe": "Europe",
+        "apac": "Asia-Pacific",
+        "mena": "Middle East",
+        "africa": "Africa"
+      }
+    },
+    "apt": {
+      "description": "Advanced Persistent Threat group with state-level capabilities. Known for sophisticated cyber operations targeting critical infrastructure, government, and defense sectors."
+    },
+    "cyberThreat": {
+      "title": "CYBER THREAT"
+    },
+    "nuclear": {
+      "types": {
+        "plant": "POWER PLANT",
+        "enrichment": "ENRICHMENT",
+        "weapons": "WEAPONS COMPLEX",
+        "research": "RESEARCH"
+      },
+      "description": "Nuclear facility under monitoring. Strategic importance for regional security and non-proliferation concerns."
+    },
+    "economic": {
+      "types": {
+        "exchange": "STOCK EXCHANGE",
+        "centralBank": "CENTRAL BANK",
+        "financialHub": "FINANCIAL HUB"
+      },
+      "closed": "CLOSED"
+    },
+    "irradiator": {
+      "subtitle": "Industrial Gamma Irradiator Facility",
+      "description": "Industrial irradiation facility using Cobalt-60 or Cesium-137 sources for medical device sterilization, food preservation, or material processing. Source: IAEA DIIF Database."
+    },
+    "pipeline": {
+      "title": "PIPELINE",
+      "types": {
+        "oil": "OIL PIPELINE",
+        "gas": "GAS PIPELINE",
+        "products": "PRODUCTS PIPELINE"
+      },
+      "status": {
+        "operating": "OPERATING",
+        "construction": "UNDER CONSTRUCTION"
+      },
+      "description": "Major {{type}} pipeline infrastructure. {{status}}"
+    },
+    "pipelineStatusDesc": {
+      "operating": "Currently operational and transporting resources.",
+      "construction": "Currently under construction."
+    },
+    "cable": {
+      "fault": "FAULT",
+      "degraded": "DEGRADED",
+      "active": "ACTIVE",
+      "major": "MAJOR",
+      "cable": "CABLE",
+      "subtitle": "Undersea Fiber Optic Cable",
+      "type": "SUBMARINE CABLE",
+      "advisory": "FAULT ADVISORY",
+      "repairDeployment": "REPAIR DEPLOYMENT",
+      "repairStatus": {
+        "onStation": "On Station",
+        "enRoute": "En Route"
+      },
+      "health": {
+        "evidence": "HEALTH EVIDENCE"
+      },
+      "description": "Undersea telecommunications cable carrying international internet traffic. These fiber optic cables form the backbone of global internet connectivity, transmitting over 95% of intercontinental data."
+    },
+    "repairShip": {
+      "note": "Repair vessel tracking indicates active deployment toward fault site.",
+      "badge": "REPAIR SHIP",
+      "description": "Repair ship tracking indicates active deployment in support of undersea cable restoration.",
+      "status": {
+        "onStation": "ON STATION",
+        "enRoute": "EN ROUTE"
+      }
+    },
+    "strategic": "सामरिक",
+    "verified": "सत्यापित",
+    "sampledList": "Showing a sampled list of {{count}} events.",
+    "reason": "REASON",
+    "threat": "THREAT",
+    "aka": "Also known as",
+    "sponsor": "SPONSOR",
+    "origin": "ORIGIN",
+    "country": "COUNTRY",
+    "malware": "MALWARE",
+    "lastSeen": "LAST SEEN",
+    "open": "OPEN",
+    "tradingHours": "TRADING HOURS",
+    "gamma": "GAMMA",
+    "city": "CITY",
+    "length": "LENGTH",
+    "operator": "OPERATOR",
+    "countries": "COUNTRIES",
+    "waypoints": "WAYPOINTS",
+    "repairEta": "REPAIR ETA",
+    "timeUnits": {
+      "m": "m",
+      "h": "h",
+      "d": "d"
+    },
+    "hotspot": {
+      "escalation": "ESCALATION ASSESSMENT",
+      "baseline": "Baseline",
+      "score": "Score",
+      "trend": "Trend",
+      "components": {
+        "news": "News",
+        "cii": "CII",
+        "geo": "Geo",
+        "military": "Military"
+      },
+      "levels": {
+        "stable": "STABLE",
+        "watch": "WATCH",
+        "elevated": "ELEVATED",
+        "high": "HIGH",
+        "critical": "CRITICAL"
+      }
+    },
+    "buttons": {
+      "track": "Track Issue",
+      "details": "View Details"
+    },
+    "historicalContext": "HISTORICAL CONTEXT",
+    "lastMajorEvent": "Last Major Event",
+    "precedents": "Precedents",
+    "cyclicalPattern": "Cyclical Pattern",
+    "whyItMatters": "WHY IT MATTERS",
+    "keyEntities": "KEY ENTITIES",
+    "relatedHeadlines": "RELATED HEADLINES",
+    "liveIntel": "Live Intelligence",
+    "loadingNews": "Loading global news...",
+    "noCoverage": "No recent global coverage",
+    "time": "Time",
+    "area": "Area",
+    "expires": "Expires",
+    "aisGapSpike": "AIS GAP SPIKE",
+    "chokepointCongestion": "CHOKEPOINT CONGESTION",
+    "darkening": "DARKENING",
+    "density": "DENSITY",
+    "darkShips": "DARK SHIPS",
+    "vesselCount": "VESSEL COUNT",
+    "window": "WINDOW",
+    "region": "REGION",
+    "fatalities": "FATALITIES",
+    "actors": "ACTORS",
+    "near": "निकट",
+    "moreEvents": "और घटनाएँ",
+    "monitoring": "निगरानी",
+    "viewUSGS": "View on USGS",
+    "expired": "समाप्त",
+    "timeAgo": {
+      "s": "{{count}} सेकंड पहले",
+      "m": "{{count}} मिनट पहले",
+      "h": "{{count}} घंटे पहले",
+      "d": "{{count}} दिन पहले"
+    },
+    "cableAdvisory": {
+      "reported": "REPORTED",
+      "impact": "IMPACT",
+      "eta": "ETA"
+    },
+    "outage": {
+      "levels": {
+        "total": "TOTAL BLACKOUT",
+        "major": "MAJOR OUTAGE",
+        "partial": "PARTIAL DISRUPTION",
+        "disruption": "DISRUPTION"
+      },
+      "reported": "REPORTED",
+      "categories": "CATEGORIES",
+      "readReport": "Read full report"
+    },
+    "datacenter": {
+      "status": {
+        "existing": "OPERATIONAL",
+        "planned": "PLANNED",
+        "decommissioned": "DECOMMISSIONED",
+        "unknown": "UNKNOWN"
+      },
+      "gpuChipCount": "GPU/CHIP COUNT",
+      "chipType": "CHIP TYPE",
+      "power": "POWER",
+      "sector": "SECTOR",
+      "attribution": "Data: Epoch AI GPU Clusters",
+      "chips": "chips",
+      "cluster": {
+        "title": "{{count}} Data Centers",
+        "totalChips": "TOTAL CHIPS",
+        "totalPower": "TOTAL POWER",
+        "operational": "OPERATIONAL",
+        "planned": "PLANNED",
+        "moreDataCenters": "+ {{count}} more data centers",
+        "sampledSites": "Showing a sampled list of {{count}} sites."
+      }
+    },
+    "startupHub": {
+      "tiers": {
+        "mega": "MEGA HUB",
+        "major": "MAJOR HUB",
+        "emerging": "EMERGING",
+        "hub": "HUB"
+      },
+      "unicorns": "UNICORNS"
+    },
+    "cloudRegion": {
+      "provider": "PROVIDER",
+      "availabilityZones": "AVAILABILITY ZONES"
+    },
+    "techHQ": {
+      "types": {
+        "faang": "BIG TECH",
+        "unicorn": "UNICORN",
+        "public": "PUBLIC",
+        "tech": "TECH"
+      },
+      "marketCap": "MARKET CAP",
+      "employees": "EMPLOYEES"
+    },
+    "accelerator": {
+      "types": {
+        "accelerator": "ACCELERATOR",
+        "incubator": "INCUBATOR",
+        "studio": "STARTUP STUDIO"
+      },
+      "founded": "FOUNDED",
+      "notableAlumni": "NOTABLE ALUMNI"
+    },
+    "techEvent": {
+      "days": {
+        "today": "TODAY",
+        "tomorrow": "TOMORROW",
+        "inDays": "IN {{count}} DAYS"
+      },
+      "date": "DATE",
+      "moreInformation": "More Information"
+    },
+    "techHQCluster": {
+      "companiesCount": "{{count}} COMPANIES",
+      "bigTechCount": "{{count}} Big Tech",
+      "unicornsCount": "{{count}} Unicorns",
+      "publicCount": "{{count}} Public",
+      "sampled": "Showing a sampled list of {{count}} companies."
+    },
+    "techEventCluster": {
+      "eventsCount": "{{count}} EVENTS",
+      "upcomingWithin2Weeks": "{{count}} upcoming within 2 weeks",
+      "sampled": "Showing a sampled list of {{count}} events."
+    },
+    "militaryFlight": {
+      "types": {
+        "fighter": "Fighter",
+        "bomber": "Bomber",
+        "transport": "Transport",
+        "tanker": "Tanker",
+        "awacs": "AWACS/AEW",
+        "reconnaissance": "Reconnaissance",
+        "helicopter": "Helicopter",
+        "drone": "UAV/Drone",
+        "patrol": "Patrol",
+        "specialOps": "Special Operations",
+        "vip": "VIP Transport"
+      },
+      "altitude": "ALTITUDE",
+      "ground": "Ground",
+      "speed": "SPEED",
+      "heading": "HEADING",
+      "hexCode": "HEX CODE",
+      "squawk": "SQUAWK",
+      "attribution": "Source: OpenSky Network"
+    },
+    "militaryVessel": {
+      "aisDark": "AIS DARK",
+      "vessel": "Vessel",
+      "speed": "SPEED",
+      "heading": "HEADING",
+      "mmsi": "MMSI",
+      "hull": "HULL #",
+      "region": "REGION",
+      "strikeGroup": "STRIKE GROUP",
+      "deploymentStatus": "STATUS",
+      "usniIntel": "USNI Intel",
+      "usniSource": "Source: USNI News Fleet Tracker",
+      "approximatePosition": "Position approximate — based on USNI weekly report, not real-time AIS.",
+      "darkDescription": "⚠ Vessel has gone dark - AIS signal lost. May indicate sensitive operations."
+    },
+    "militaryCluster": {
+      "flightActivity": {
+        "exercise": "Military Exercise",
+        "patrol": "Patrol Activity",
+        "transport": "Transport Operations",
+        "unknown": "Military Activity"
+      },
+      "moreAircraft": "+{{count}} more aircraft",
+      "aircraftCount": "{{count}} AIRCRAFT",
+      "aircraft": "AIRCRAFT",
+      "activity": "ACTIVITY",
+      "primary": "PRIMARY",
+      "trackedAircraft": "TRACKED AIRCRAFT",
+      "vesselActivity": {
+        "exercise": "Naval Exercise",
+        "deployment": "Naval Deployment",
+        "patrol": "Patrol Activity",
+        "transit": "Fleet Transit",
+        "unknown": "Naval Activity"
+      },
+      "moreVessels": "+{{count}} more vessels",
+      "vesselsCount": "{{count}} VESSELS",
+      "vessels": "VESSELS",
+      "trackedVessels": "TRACKED VESSELS"
+    },
+    "naturalEvent": {
+      "closed": "CLOSED",
+      "active": "ACTIVE",
+      "reported": "REPORTED",
+      "viewOnSource": "View on {{source}}",
+      "attribution": "Data: NASA EONET"
+    },
+    "port": {
+      "types": {
+        "container": "CONTAINER",
+        "oil": "OIL TERMINAL",
+        "lng": "LNG TERMINAL",
+        "naval": "NAVAL PORT",
+        "mixed": "MIXED",
+        "bulk": "BULK"
+      },
+      "worldRank": "WORLD RANK"
+    },
+    "spaceport": {
+      "status": {
+        "active": "ACTIVE",
+        "construction": "CONSTRUCTION",
+        "inactive": "INACTIVE"
+      },
+      "launchActivity": "LAUNCH ACTIVITY",
+      "description": "Strategic space launch facility. Launch cadence and orbit access capabilities are key geopolitical indicators."
+    },
+    "mineral": {
+      "status": {
+        "producing": "PRODUCING",
+        "development": "DEVELOPMENT",
+        "exploration": "EXPLORATION"
+      },
+      "projectSubtitle": "{{mineral}} PROJECT"
+    },
+    "stockExchange": {
+      "marketCap": "MARKET CAP"
+    },
+    "financialCenter": {
+      "gfciRank": "GFCI RANK",
+      "specialties": "SPECIALTIES"
+    },
+    "centralBank": {
+      "currency": "CURRENCY"
+    },
+    "commodityHub": {
+      "commodities": "COMMODITIES"
+    },
+    "iranEvent": {
+      "relatedEvents": "Related Events"
+    },
+    "hotspotSubtexts": {
+      "conflict_zone": "Conflict Zone",
+      "dprk_watch": "DPRK Watch",
+      "egypt_gis": "Egypt/GIS",
+      "energy_space": "Energy/Space",
+      "financial_hub": "Financial Hub",
+      "gchq_mi6": "GCHQ/MI6",
+      "greenland_intel": "Greenland Intel",
+      "haiti_crisis": "Haiti Crisis",
+      "irgc_activity": "IRGC Activity",
+      "insurgency_coups": "Insurgency/Coups",
+      "iraq_pmf": "Iraq/PMF",
+      "kremlin_activity": "Kremlin Activity",
+      "lebanon_hezbollah": "Lebanon/Hezbollah",
+      "mossad_idf": "Mossad/IDF",
+      "nato_hq": "NATO HQ",
+      "pla_mss_activity": "PLA/MSS Activity",
+      "pentagon_pizza_index": "Pentagon Pizza Index",
+      "piracy_conflict": "Piracy/Conflict",
+      "qatar_al_udeid": "Qatar/Al Udeid",
+      "saudi_gip_mbs": "Saudi GIP/MBS",
+      "strait_watch": "Strait Watch",
+      "syria_crisis": "Syria Crisis",
+      "tech_ai_hub": "Tech/AI Hub",
+      "turkey_mit": "Turkey/MIT",
+      "uae_ecsr": "UAE/ECSR",
+      "venezuela_crisis": "Venezuela Crisis",
+      "yemen_houthis": "Yemen/Houthis"
+    }
+  },
+  "signals": {
+    "context": {
+      "prediction_leads_news": {
+        "whyItMatters": "Prediction markets often price in information before it becomes news—traders may have early access to developments.",
+        "actionableInsight": "Monitor for breaking news in the next 1-6 hours that could explain the market move.",
+        "confidenceNote": "Higher confidence if multiple prediction markets move in same direction."
+      },
+      "news_leads_markets": {
+        "whyItMatters": "News is breaking faster than markets are reacting—potential mispricing opportunity.",
+        "actionableInsight": "Watch for market catch-up as algorithms and traders digest the news.",
+        "confidenceNote": "Stronger signal if news is from Tier 1 wire services."
+      },
+      "silent_divergence": {
+        "whyItMatters": "Market moving significantly without any identifiable news catalyst—possible insider knowledge, algorithmic trading, or unreported development.",
+        "actionableInsight": "Investigate alternative data sources; news may emerge later explaining the move.",
+        "confidenceNote": "Lower confidence as cause is unknown—treat as early warning, not confirmed intelligence."
+      },
+      "velocity_spike": {
+        "whyItMatters": "A story is accelerating across multiple news sources—indicates growing significance and potential for market/policy impact.",
+        "actionableInsight": "This topic warrants immediate attention; expect official statements or market reactions.",
+        "confidenceNote": "Higher confidence with more sources; check if Tier 1 sources are among them."
+      },
+      "keyword_spike": {
+        "whyItMatters": "A term is appearing at significantly higher frequency than its baseline across multiple sources, indicating a developing story.",
+        "actionableInsight": "Review related headlines and AI summary, then correlate with country instability and market moves.",
+        "confidenceNote": "Confidence increases with stronger baseline multiplier and broader source diversity."
+      },
+      "convergence": {
+        "whyItMatters": "Multiple independent source types confirming same event—cross-validation increases likelihood of accuracy.",
+        "actionableInsight": "Treat this as high-confidence intelligence; triangulation reduces false positive risk.",
+        "confidenceNote": "Very high confidence when wire + government + intel sources align."
+      },
+      "triangulation": {
+        "whyItMatters": "The \"authority triangle\" (wire services, government sources, intel specialists) are aligned—this is the gold standard for breaking news confirmation.",
+        "actionableInsight": "This is actionable intelligence; expect market/policy reactions imminently.",
+        "confidenceNote": "Highest confidence signal in the system—multiple authoritative sources agree."
+      },
+      "flow_drop": {
+        "whyItMatters": "Physical commodity flow disruption detected—supply constraints often precede price spikes.",
+        "actionableInsight": "Monitor energy commodity prices; assess supply chain exposure.",
+        "confidenceNote": "Confidence depends on disruption duration and alternative supply availability."
+      },
+      "flow_price_divergence": {
+        "whyItMatters": "Supply disruption news is not yet reflected in commodity prices—potential information edge.",
+        "actionableInsight": "Either markets are slow to react, or the disruption is less significant than reported.",
+        "confidenceNote": "Medium confidence—markets may have better information than news reports."
+      },
+      "geo_convergence": {
+        "whyItMatters": "Multiple news events clustering around same geographic location—potential escalation or coordinated activity.",
+        "actionableInsight": "Increase monitoring priority for this region; correlate with satellite/AIS data if available.",
+        "confidenceNote": "Higher confidence if events span multiple source types and time periods."
+      },
+      "explained_market_move": {
+        "whyItMatters": "Market move has clear news catalyst—no mystery, price action reflects known information.",
+        "actionableInsight": "Understand the narrative driving the move; assess if reaction is proportional.",
+        "confidenceNote": "High confidence—news and price action are correlated."
+      },
+      "hotspot_escalation": {
+        "whyItMatters": "Geopolitical hotspot showing significant escalation based on news activity, country instability, geographic convergence, and military presence.",
+        "actionableInsight": "Increase monitoring priority; assess downstream impacts on infrastructure, markets, and regional stability.",
+        "confidenceNote": "Confidence weighted by multiple data sources—news (35%), country instability (25%), geo-convergence (25%), military activity (15%)."
+      },
+      "sector_cascade": {
+        "whyItMatters": "Market movement is cascading across related sectors—indicates systemic reaction to a catalyzing event.",
+        "actionableInsight": "Identify the primary catalyst; assess exposure across correlated assets.",
+        "confidenceNote": "Higher confidence when multiple sectors move with similar velocity and direction."
+      },
+      "military_surge": {
+        "whyItMatters": "Military transport activity significantly above baseline—indicates potential deployment, humanitarian operation, or force projection.",
+        "actionableInsight": "Correlate with regional news; assess nearby base activity and naval movements.",
+        "confidenceNote": "Higher confidence with sustained activity over multiple hours and diverse aircraft types."
+      },
+      "fallback": {
+        "whyItMatters": "Signal detected.",
+        "actionableInsight": "Monitor for developments.",
+        "confidenceNote": "Standard confidence."
+      }
+    }
+  },
+  "alerts": {
+    "instabilityRising": "{{country}} अस्थिरता बढ़ रही है",
+    "instabilityFalling": "{{country}} अस्थिरता गिर रही है",
+    "indexRose": "अस्थिरता सूचकांक {{from}} से {{to}} तक बढ़ा ({{change}})। कारक: {{driver}}",
+    "indexFell": "अस्थिरता सूचकांक {{from}} से {{to}} तक गिरा ({{change}})। कारक: {{driver}}",
+    "geoAlert": "भौगोलिक चेतावनी: {{location}}",
+    "cascadeAlert": "अवसंरचना कैस्केड चेतावनी",
+    "infraAlert": "अवसंरचना चेतावनी: {{name}}",
+    "countriesAffected": "{{count}} देश प्रभावित, सर्वाधिक प्रभाव: {{impact}}",
+    "alert": "चेतावनी: {{location}}",
+    "multipleRegions": "कई क्षेत्र",
+    "trending": "\"{{term}}\" ट्रेंडिंग - {{hours}} घंटों में {{count}} उल्लेख",
+    "eventsDetected": "क्षेत्र में {{count}} घटनाएँ ({{lat}}°, {{lon}}°)"
+  },
+  "intel": {
+    "topics": {
+      "military": {
+        "name": "सैन्य गतिविधि",
+        "description": "सैन्य अभ्यास, तैनाती और संचालन"
+      },
+      "cyber": {
+        "name": "साइबर खतरे",
+        "description": "साइबर हमले, रैनसमवेयर और डिजिटल खतरे"
+      },
+      "nuclear": {
+        "name": "परमाणु",
+        "description": "परमाणु कार्यक्रम, IAEA निरीक्षण, प्रसार"
+      },
+      "sanctions": {
+        "name": "प्रतिबंध",
+        "description": "आर्थिक प्रतिबंध और व्यापार प्रतिबंध"
+      },
+      "intelligence": {
+        "name": "खुफिया",
+        "description": "जासूसी, खुफिया संचालन, निगरानी"
+      },
+      "maritime": {
+        "name": "समुद्री सुरक्षा",
+        "description": "नौसैनिक संचालन, समुद्री चोक पॉइंट, समुद्री मार्ग"
+      }
+    }
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "noData": "कोई डेटा उपलब्ध नहीं",
+    "noDataAvailable": "कोई डेटा उपलब्ध नहीं",
+    "updated": "अभी अपडेट हुआ",
+    "ago": "{{time}} पहले",
+    "retrying": "पुनः प्रयास हो रहा है...",
+    "failedToLoad": "डेटा लोड करने में विफल",
+    "noDataShort": "कोई डेटा नहीं",
+    "upstreamUnavailable": "अपस्ट्रीम API अनुपलब्ध — स्वचालित पुनः प्रयास होगा",
+    "loadingUcdpEvents": "UCDP घटनाएँ लोड हो रही हैं",
+    "loadingStablecoins": "स्टेबलकॉइन्स लोड हो रहे हैं...",
+    "scanningThermalData": "थर्मल डेटा स्कैन हो रहा है",
+    "calculatingExposure": "जोखिम की गणना हो रही है",
+    "computingSignals": "संकेतों की गणना हो रही है...",
+    "loadingEtfData": "ETF डेटा लोड हो रहा है...",
+    "loadingGiving": "वैश्विक दान डेटा लोड हो रहा है",
+    "loadingDisplacement": "विस्थापन डेटा लोड हो रहा है",
+    "loadingClimateData": "जलवायु डेटा लोड हो रहा है",
+    "failedTechReadiness": "तकनीक तत्परता डेटा लोड करने में विफल",
+    "failedRiskOverview": "जोखिम अवलोकन गणना में विफल",
+    "failedPredictions": "पूर्वानुमान लोड करने में विफल",
+    "failedCII": "CII गणना में विफल",
+    "failedDependencyGraph": "निर्भरता ग्राफ़ बनाने में विफल",
+    "failedIntelFeed": "खुफिया फ़ीड लोड करने में विफल",
+    "failedMarketData": "बाज़ार डेटा लोड करने में विफल",
+    "failedSectorData": "सेक्टर डेटा लोड करने में विफल",
+    "failedCommodities": "वस्तुएँ लोड करने में विफल",
+    "failedCryptoData": "क्रिप्टो डेटा लोड करने में विफल",
+    "rateLimitedMarket": "बाज़ार डेटा अस्थायी रूप से अनुपलब्ध (दर सीमित)",
+    "failedClusterNews": "समाचार क्लस्टर करने में विफल",
+    "noNewsAvailable": "कोई समाचार उपलब्ध नहीं",
+    "noActiveTechHubs": "कोई सक्रिय तकनीक केंद्र नहीं",
+    "noActiveGeoHubs": "कोई सक्रिय भू-राजनीतिक केंद्र नहीं",
+    "allSourcesDisabled": "सभी स्रोत अक्षम",
+    "allIntelSourcesDisabled": "सभी खुफिया स्रोत अक्षम",
+    "noEventsInCategory": "इस श्रेणी में कोई घटना नहीं",
+    "exportCsv": "CSV निर्यात",
+    "exportJson": "JSON निर्यात",
+    "exportData": "डेटा निर्यात",
+    "selectAll": "सभी चुनें",
+    "selectNone": "कोई नहीं चुनें",
+    "unrest": "अशांति",
+    "conflict": "संघर्ष",
+    "security": "सुरक्षा",
+    "information": "सूचना",
+    "shareStory": "कहानी साझा करें",
+    "exportImage": "छवि निर्यात",
+    "exportPdf": "PDF निर्यात",
+    "new": "नया",
+    "live": "लाइव",
+    "cached": "कैश्ड",
+    "unavailable": "अनुपलब्ध",
+    "close": "बंद करें",
+    "currentVariant": "(वर्तमान)",
+    "retry": "पुनः प्रयास",
+    "refresh": "रीफ़्रेश",
+    "all": "सभी"
+  }
+}
